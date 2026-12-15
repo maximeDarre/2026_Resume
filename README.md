@@ -18,18 +18,6 @@
 <details>
 <summary>Display English version</summary>
 
-# CONCEPT DEVELOPER
-# WEB AND MOBILE WEB
-
-## DARRÉ MAXIME
-
-### “Solve a problem and you will remove a hundred others.” — Confucius
-
-**Location:** Muret 31600  
-**Phone:** 0610564484  
-**Email:** maxime.darr@gmail.com  
-**Driver’s license:** Category B + personal vehicle
-
 ### Professional skills
 
 **Front end development, following information security recommendations (ISI)**
