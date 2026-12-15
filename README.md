@@ -18,51 +18,65 @@
 <details>
 <summary>Display English version</summary>
 
-### Professional skills
+## 📌 Professional skills
 
-**Front end development, following information security recommendations (ISI)**
+### Front end development, following information security recommendations (ISI)
 
 - Design application mockups
 - Build static and responsive web interfaces
 - Develop dynamic web applications
 - Build user interfaces with content management or e-commerce solutions
 
-**Back end development, following information security recommendations (ISI)**
+### Back end development, following information security recommendations (ISI)
 
 - Create databases
 - Develop components for database access
 - Design and implement components within a content management or e-commerce application
 
-### Professional experience
+---
 
-**Application designer/developer**  
-DSI company (Toulouse) — 1st project | 2023-2025
+## 💼 Professional experience
+
+### Application designer/developer 
+**DSI company (Toulouse) — 1st project | 2023-2025**
 
 - Developed an IaaS reclamation management website
 - Developed front-end, back-end and SGBD components with ReactJS, Node.js and AWS
 - Worked in an Agile team using JIRA tasks
 
-**Application designer/developer**  
-DSI company (Toulouse) — 2nd project | Employed since 2025
+### Application designer/developer 
+**DSI company (Toulouse) — 2nd project | Employed since 2025**
 
 - Assisted in developing a data transfer application in IaaS and a data management application
 - Developed front-end and SGBD components with Angular, Python, Node.js and AWS
 - Worked in teams, managed client relationships and application operations
 
-### Education
+---
+
+## 🎓 Education
 
 - **SAP ABAP developer training** — Aelion (Toulouse), 2023
 - **Professional title: Application Designer and Developer** — LDNR Formation (Labège), 2022 — equivalent to BAC +3/+4
 - **Professional title: Web and mobile web developer** — Adrar Formation (Ramonville), 2020 — equivalent to BTS
 
-### Strengths
+---
+
+## 🛠️ LANGUAGE AND TECHNOLOGIES
+
+| Front-end | Back-end | Base de données | DevOps |
+|---|---|---|---|
+| React | Node.js | MySQL | AWS |
+| Angular | Python |  | Git |
+| TypeScript |  |  | GitHub |
+
+## ⭐ Strengths
 
 - Adaptability
 - Independent
 - Creative
 - Empathy and attentive listening
 
-### Interests
+## 🌍 Interests
 
 - Trip to China — January to March 2013
 - Swimming
