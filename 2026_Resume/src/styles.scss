@@ -1,1 +1,101 @@
-/* You can add global styles to this file, and also import other style files */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap');
+
+:root {
+  --navy: #14244a;
+  --purple: #8c5cf5;
+  --lavender: #b6a2ff;
+  --ink: #263752;
+  --muted: #7b8291;
+  --paper: #ffffff;
+  --off-white: #f5f7fb;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-snap-type: y mandatory;
+}
+
+body {
+  margin: 0;
+  font-family: 'Montserrat', Arial, sans-serif;
+  color: var(--ink);
+  background: var(--off-white);
+}
+
+[data-resume-section] {
+  display: block;
+  min-height: 100svh;
+  scroll-snap-align: start;
+  scroll-snap-stop: always;
+}
+
+.resume-section {
+  min-height: 100svh;
+  display: grid;
+  align-content: center;
+  overflow: hidden;
+  padding: clamp(2rem, 7vh, 5rem) clamp(1.25rem, 8vw, 7rem);
+}
+
+.section-kicker {
+  margin: 0 0 0.75rem;
+  color: var(--purple);
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.32em;
+  text-transform: uppercase;
+}
+
+.section-title {
+  margin: 0 0 2rem;
+  color: var(--navy);
+  font-size: clamp(2.25rem, 5vw, 5rem);
+  line-height: 0.95;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.25rem;
+}
+
+.content-card {
+  border: 1px solid rgb(20 36 74 / 9%);
+  border-radius: 1.25rem;
+  background: rgb(255 255 255 / 92%);
+  box-shadow: 0 18px 50px rgb(20 36 74 / 10%);
+  padding: clamp(1.25rem, 3vw, 2.25rem);
+}
+
+.content-card h2,
+.content-card h3 {
+  color: var(--navy);
+}
+
+.content-card ul {
+  margin: 1rem 0 0;
+  padding-left: 1.2rem;
+}
+
+.content-card li {
+  margin: 0.55rem 0;
+  line-height: 1.55;
+}
+
+@media (max-width: 800px) {
+  .resume-section {
+    align-content: start;
+    min-height: 100svh;
+    padding: 4.25rem 1.25rem 3rem;
+  }
+
+  .card-grid {
+    grid-template-columns: 1fr;
+  }
+}

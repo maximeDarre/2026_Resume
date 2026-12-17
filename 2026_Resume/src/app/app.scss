@@ -1,0 +1,58 @@
+.section-nav {
+  position: fixed;
+  z-index: 50;
+  right: 1.25rem;
+  top: 50%;
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+  transform: translateY(-50%);
+}
+
+.section-nav button {
+  width: 0.75rem;
+  height: 0.75rem;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: rgb(255 255 255 / 55%);
+  box-shadow: 0 0 0 1px rgb(20 36 74 / 25%);
+  cursor: pointer;
+  transition: 180ms ease;
+}
+
+.section-nav button.active {
+  background: #8c5cf5;
+  box-shadow: 0 0 0 5px rgb(140 92 245 / 18%);
+  transform: scale(1.15);
+}
+
+.section-nav button span {
+  position: absolute;
+  right: 1.35rem;
+  width: max-content;
+  padding: 0.25rem 0.5rem;
+  border-radius: 0.25rem;
+  background: #14244a;
+  color: white;
+  font-size: 0.72rem;
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(-0.1rem);
+  transition: opacity 150ms ease;
+}
+
+.section-nav button:hover span,
+.section-nav button:focus-visible span {
+  opacity: 1;
+}
+
+@media (max-width: 700px) {
+  .section-nav {
+    right: 0.65rem;
+  }
+
+  .section-nav button span {
+    display: none;
+  }
+}
