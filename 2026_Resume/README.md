@@ -1,59 +1,176 @@
-# 2026Resume
+<div align="center">
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 22.0.5.
+# APPLICATION AND WEBSITE DEVELOPER
 
-## Development server
+## DARRÉ MAXIME
 
-To start a local development server, run:
+### « Solve one problem, and you'll avoid a hundred others. » — Confucius
 
-```bash
-ng serve
-```
+[![Email](https://img.shields.io/badge/Email-maxime.darr%40gmail.com-8957E5?style=for-the-badge&logo=gmail&logoColor=white)](mailto:maxime.darr@gmail.com)
+[![Téléphone](https://img.shields.io/badge/Téléphone-0610564484-243A73?style=for-the-badge)](tel:+33610564484)
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+📍 Muret 31600 &nbsp;·&nbsp; 🚗 Driver license + Personal vehicle
 
-## Code scaffolding
+</div>
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+---
 
-```bash
-ng generate component component-name
-```
+<details>
+<summary>Display English version</summary>
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+## 📌 Professional skills
 
-```bash
-ng generate --help
-```
+### Front end development, following information security recommendations (ISI)
 
-## Building
+- Design application mockups
+- Build static and responsive web interfaces
+- Develop dynamic web applications
+- Build user interfaces with content management or e-commerce solutions
 
-To build the project run:
+### Back end development, following information security recommendations (ISI)
 
-```bash
-ng build
-```
+- Create databases
+- Develop components for database access
+- Design and implement components within a content management or e-commerce application
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
+---
 
-## Running unit tests
+## 💼 Professional experience
 
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
+### Application designer/developer 
+**DSI company (Toulouse) — 1st project | 2023-2025**
 
-```bash
-ng test
-```
+- Developed an IaaS reclamation management website
+- Developed front-end, back-end and SGBD components with ReactJS, Node.js and AWS
+- Worked in an Agile team using JIRA tasks
 
-## Running end-to-end tests
+### Application designer/developer 
+**DSI company (Toulouse) — 2nd project | Employed since 2025**
 
-For end-to-end (e2e) testing, run:
+- Assisted in developing a data transfer application in IaaS and a data management application
+- Developed front-end and SGBD components with Angular, Python, Node.js and AWS
+- Worked in teams, managed client relationships and application operations
 
-```bash
-ng e2e
-```
+---
 
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
+## 🎓 Education
 
-## Additional Resources
+- **SAP ABAP developer training** — Aelion (Toulouse), 2023
+- **Professional title: Application Designer and Developer** — LDNR Formation (Labège), 2022 — equivalent to BAC +3/+4
+- **Professional title: Web and mobile web developer** — Adrar Formation (Ramonville), 2020 — equivalent to BTS
 
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+---
+
+## 🛠️ LANGUAGE AND TECHNOLOGIES
+
+| Front-end | Back-end | Base de données | DevOps |
+|---|---|---|---|
+| React | Node.js | MySQL | AWS |
+| Angular | Python |  | Git |
+| TypeScript |  |  | GitHub |
+
+## ⭐ Strengths
+
+- Adaptability
+- Independent
+- Creative
+- Empathy and attentive listening
+
+## 🌍 Interests
+
+- Trip to China — January to March 2013
+- Swimming
+- Wood sculpture
+- Writing
+
+</details>
+
+---
+
+<details>
+<summary>Afficher la version française</summary>
+
+## 📌 COMPÉTENCES PROFESSIONNELLES
+
+### Développer la partie front end en respectant les recommandations de sécurité informatique (SSI)
+
+- Maquetter une application
+- Réaliser une interface utilisateur web statique et adaptable
+- Développer une application web dynamique
+- Réaliser une interface utilisateur avec une solution de gestion de contenu ou e-commerce
+
+### Développer la partie back end en respectant les recommandations de sécurité informatique (SSI)
+
+- Créer une base de données
+- Développer les composants d’accès aux données
+- Élaborer et mettre en œuvre des composants dans une application de gestion de contenu ou e-commerce
+
+---
+
+## 💼 EXPÉRIENCES PROFESSIONNELLES
+
+### Concepteur développeur d’applications
+**Entreprise DSI (Toulouse) — 1er projet | 2023-2025**
+
+- Développement d’un site web de gestion des réclamations en IaaS
+- Développement du front-end, back-end et SCBD en ReactJS, Node.js et AWS
+- Travail d’équipe en AGILE avec tâches sur JIRA
+
+### Concepteur développeur d’applications
+**Entreprise DSI (Toulouse) — 2ème projet | En poste depuis 2025**
+
+- Aide au développement d’une application de transferts de données en IaaS ainsi qu’à une application de gestion de données
+- Développement du front, du SGBD en Angular, Python, Node.js et AWS
+- Travail d’équipe, relation clients, gestion du run d’applications
+
+---
+
+## 🎓 FORMATIONS VALIDÉES
+
+### Formation SAP développeurs ABAP (préparation opérationnelle à l’emploi)
+**Aelion (Toulouse) | 2023**
+
+### Formation au titre professionnel Concepteur développeur d’applications
+**LDNR Formation (Labège) | 2022**
+
+*Équivalent BAC +3/+4*
+
+### Formation au titre professionnel de développeur web et web mobile
+**Adrar Formation (Ramonville) | 2020**
+
+*Équivalent BTS*
+
+---
+
+## 🛠️ LANGAGES ET TECHNOLOGIES
+
+| Front-end | Back-end | Base de données | DevOps |
+|---|---|---|---|
+| React | Node.js | MySQL | AWS |
+| Angular | Python |  | Git |
+| TypeScript |  |  | GitHub |
+
+## ⭐ ATOUTS
+
+- Capacités d’adaptation
+- Autonome
+- Créatif
+- Empathique, à l’écoute
+
+## 🌍 DIVERS
+
+- Voyage en Chine — janvier à mars 2013
+- Natation
+- Sculpture sur bois
+- Écriture
+
+</details>
+
+---
+
+<details>
+<summary>Voir le CV original au format PNG</summary>
+
+<img src="Concepteur%20Darr%C3%A9%20maxime%202026%20nouvelle%20phrase.png" alt="CV original de Darré Maxime" />
+
+</details>
