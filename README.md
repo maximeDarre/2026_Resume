@@ -6,7 +6,7 @@
 
 ### « Solve one problem, and you'll avoid a hundred others. » — Confucius
 
-[![Email](https://img.shields.io/badge/Email-maxime.darr%40gmail.com-8957E5?style=for-the-badge&logo=gmail&logoColor=purple)](mailto:maxime.darr@gmail.com)
+[![Email](https://img.shields.io/badge/Email-maxime.darr%40gmail.com-8957E5?style=for-the-badge&logo=gmail&logoColor=white)](mailto:maxime.darr@gmail.com)
 [![Téléphone](https://img.shields.io/badge/Téléphone-0610564484-243A73?style=for-the-badge)](tel:+33610564484)
 
 📍 Muret 31600 &nbsp;·&nbsp; 🚗 Driver license + Personal vehicle
