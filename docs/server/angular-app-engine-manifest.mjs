@@ -1,6 +1,6 @@
 
 export default {
-  basePath: "/",
+  basePath: "/2026_Resume",
   allowedHosts: [],
   supportedLocales: {
   "en-US": ""
